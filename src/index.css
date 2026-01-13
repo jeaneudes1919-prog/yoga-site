@@ -1,0 +1,9 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Styles globaux pour une ambiance fluide */
+body {
+  background-color: #F5F5F0; /* Couleur sable apaisante */
+  color: #2C3E50;
+}
